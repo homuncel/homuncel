@@ -14,7 +14,7 @@ body:
     attributes:
       label: Homuncel version
       description: Output of `homuncel --version`
-      placeholder: "0.1.49"
+      placeholder: "0.1.55"
     validations:
       required: true
   - type: dropdown
