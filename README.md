@@ -8,7 +8,7 @@
 
 Describe the outcome. Homuncel reads your project, plans, edits, runs your tests, and doesn't stop until the result checks out. On your machine, with your keys.
 
-[![Latest release](https://img.shields.io/github/v/release/homuncel/homuncel?label=release&color=f7ac4d)](https://github.com/homuncel/homuncel/releases/latest) [![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-3a342f)](https://homuncel.netlify.app/docs/getting-started/install) [![Docs](https://img.shields.io/badge/docs-homuncel.netlify.app-76cf8a)](https://homuncel.netlify.app/) [![Free to use](https://img.shields.io/badge/license-free%20to%20use-a39d97)](LICENSE.md)
+[![Latest release](https://img.shields.io/github/v/release/homuncel/homuncel?label=release&color=5bae59)](https://github.com/homuncel/homuncel/releases/latest) [![Platforms](https://img.shields.io/badge/platforms-Linux%20%7C%20macOS%20%7C%20Windows-3a342f)](https://homuncel.netlify.app/docs/getting-started/install) [![Docs](https://img.shields.io/badge/docs-homuncel.netlify.app-76cf8a)](https://homuncel.netlify.app/) [![Free to use](https://img.shields.io/badge/license-free%20to%20use-a39d97)](LICENSE.md)
 
 **[Docs](https://homuncel.netlify.app/)** · **[Quickstart](https://homuncel.netlify.app/docs/getting-started/quickstart)** · **[Changelog](https://homuncel.netlify.app/docs/reference/changelog)** · **[Discussions](https://github.com/homuncel/homuncel/discussions)**
 
@@ -16,7 +16,7 @@ Describe the outcome. Homuncel reads your project, plans, edits, runs your tests
 
 <img src="assets/demo.gif" alt="Homuncel finds and fixes a pricing bug: it runs the failing test, reads the code, edits one line after approval, and re-runs the tests" width="860" />
 
-<sub>A real session with Homuncel 0.1.49: it runs the failing test, finds the bug, asks before acting, fixes one line, and verifies.</sub>
+<sub>A real session with Homuncel 0.1.55: it runs the failing test, finds the bug, asks before acting, fixes one line, and verifies.</sub>
 
 </div>
 
